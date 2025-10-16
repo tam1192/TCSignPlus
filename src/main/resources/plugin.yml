@@ -1,0 +1,8 @@
+name: TCSignPlus
+version: '1.0-SNAPSHOT'
+main: org.adw39.tsp.TCSignPlus
+api-version: '1.21'
+prefix: TCSignPlus
+authors: [ nikki9750 ]
+description: Add Sign feature to Train Carts
+website: https://adw39.org
